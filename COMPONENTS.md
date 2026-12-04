@@ -15,9 +15,10 @@ Do not edit `css/site.css` or `js/site.js`. Page-only rules go in a `<style>` bl
 <meta property="og:title" content="..."><meta property="og:description" content="...">
 <meta name="theme-color" content="#FDFDFB">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&amp;family=Public+Sans:wght@400;500;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<!-- Fonts are self-hosted in fonts/ (@font-face rules at the top of css/site.css). Preload the two main files: -->
+<link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/libre-caslon-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Also copy the Content-Security-Policy and referrer <meta> tags from index.html. Never add Google Fonts or other third-party CSS/JS. -->
 <link rel="stylesheet" href="css/site.css">
 <script src="js/site.js" defer></script>
 </head>
