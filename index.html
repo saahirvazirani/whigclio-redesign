@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://i0.wp.com https://whigclio.princeton.edu; frame-src https://calendar.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The American Whig-Cliosophic Society | Princeton University</title>
@@ -10,12 +12,12 @@
 <meta property="og:title" content="The American Whig-Cliosophic Society | Princeton University">
 <meta property="og:description" content="The nation&rsquo;s oldest collegiate literary and debating society, founded by students like James Madison and Aaron Burr.">
 <meta property="og:image" content="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=1200&amp;ssl=1">
-<meta name="theme-color" content="#13233B">
+<meta name="theme-color" content="#FDFDFB">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://i0.wp.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&amp;family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&amp;family=Public+Sans:wght@400;500;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <script src="js/site.js" defer></script>
 </head>
@@ -25,7 +27,6 @@
   <a class="skip-link" href="#main">Skip to main content</a>
   <div class="container site-header__inner">
     <a class="wordmark" href="index.html" aria-current="page" aria-label="Whig-Clio, The American Whig-Cliosophic Society, home">
-      <svg class="wordmark__glyph" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12 16 4l13 8z"/><path d="M7 15v10M13 15v10M19 15v10M25 15v10"/><path d="M4 27h24M2 30h28"/></svg>
       <span class="wordmark__text">
         <span class="wordmark__name">Whig&#8209;Clio</span>
         <span class="wordmark__sub">The American Whig&#8209;Cliosophic Society</span>
@@ -55,7 +56,7 @@
         <li><a class="nav-link" href="madison-award.html">Madison Award</a></li>
         <li><a class="nav-link" href="events.html">Events</a></li>
         <li><a class="nav-link" href="laws/index.html">Society Laws</a></li>
-        <li class="nav-cta"><a class="btn btn--primary btn--sm" href="join.html">Join Whig&#8209;Clio</a></li>
+        <li class="nav-cta"><a class="btn btn--quiet btn--sm" href="join.html">Join Whig&#8209;Clio</a></li>
       </ul>
     </nav>
   </div>
@@ -63,172 +64,120 @@
 
 <main id="main">
 
-  <!-- 1 Hero -->
   <section class="hero" aria-labelledby="hero-title">
-    <img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=1200&amp;ssl=1" srcset="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=640&amp;ssl=1 640w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=960&amp;ssl=1 960w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=1200&amp;ssl=1 1200w" sizes="100vw" width="1200" height="744" alt="Ionic columns of Whig Hall at dusk" class="hero__img" fetchpriority="high">
-    <div class="container hero__inner">
-      <p class="eyebrow">Est. 1765 &middot; Princeton University</p>
-      <h1 id="hero-title">The American Whig&#8209;Cliosophic Society</h1>
-      <p class="hero__lede">The nation&rsquo;s oldest collegiate literary and debating society, founded by students like James Madison and Aaron Burr.</p>
-      <div class="cluster">
-        <a class="btn btn--primary" href="https://forms.gle/dryNSvXdaiHqgxig6">Join the mailing list <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn--light" href="events.html">See upcoming events</a>
+    <div class="container hero__grid">
+      <div>
+        <h1 id="hero-title">The American Whig&#8209;Cliosophic Society</h1>
+        <p class="hero__lede">Founded in 1765 at Princeton University by students including James Madison and Aaron Burr, Whig&#8209;Clio is the oldest collegiate literary and debating society in the United States.</p>
+        <div class="cluster">
+          <a class="btn" href="https://forms.gle/dryNSvXdaiHqgxig6">Join the mailing list</a>
+          <a href="#events">Upcoming events</a>
+        </div>
       </div>
+      <img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=1200&amp;ssl=1" srcset="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=640&amp;ssl=1 640w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=960&amp;ssl=1 960w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=1200&amp;ssl=1 1200w" sizes="(min-width:900px) 55vw, 100vw" width="1200" height="744" alt="Ionic columns of Whig Hall at dusk" class="hero__img" fetchpriority="high">
     </div>
   </section>
 
-  <!-- 2 Facts strip -->
-  <section class="facts" aria-label="The Society at a glance">
+  <section class="section section--tight section--rule" id="events" aria-labelledby="events-title">
     <div class="container">
-      <ul class="facts__list">
-        <li class="fact" data-reveal style="--i:0"><span class="fact__num">1765</span><span class="fact__label">Founded</span></li>
-        <li class="fact" data-reveal style="--i:1"><span class="fact__num">250+</span><span class="fact__label">Years of Senate debate</span></li>
-        <li class="fact" data-reveal style="--i:2"><span class="fact__num">5</span><span class="fact__label">Subsidiary organizations</span></li>
-        <li class="fact" data-reveal style="--i:3"><span class="fact__num">1960</span><span class="fact__label">First James Madison Award</span></li>
+      <div class="section__head">
+        <h2 id="events-title">Events</h2>
+        <p>These are the most recent events on the Society&rsquo;s calendar. Current dates are on the Student and Public Google Calendars.</p>
+      </div>
+      <ul class="event-list">
+        <li class="event">
+          <div class="event__date"><time datetime="2026-04-30">Apr 30, 2026</time><span>5:00 pm</span></div>
+          <div>
+            <h3 class="event__title"><a href="events.html">Ilya Shapiro of the Manhattan Institute</a></h3>
+            <p class="event__place">Free and open to the public. A moderated Q&amp;A on free speech on college campuses, presented by the Cliosophic Society.</p>
+          </div>
+        </li>
+        <li class="event">
+          <div class="event__date"><time datetime="2026-04-27">Apr 27, 2026</time><span>5:00 to 6:00 pm</span></div>
+          <div>
+            <h3 class="event__title"><a href="events.html">Spring 2026 PLJ Symposium: Presenting Volume 5 Issues 1 &amp; 2</a></h3>
+            <p class="event__place">Senate Chamber, 2nd Floor Whig Hall</p>
+          </div>
+        </li>
+        <li class="event">
+          <div class="event__date"><time datetime="2026-04-25">Apr 25, 2026</time><span>4:30 to 5:30 pm</span></div>
+          <div>
+            <h3 class="event__title"><a href="events.html">The Past, Present, and Future of India&ndash;Pakistan Relations</a></h3>
+            <p class="event__place">Whig Hall. A diplomacy workshop presented by the International Relations Council.</p>
+          </div>
+        </li>
       </ul>
-    </div>
-  </section>
-
-  <!-- 3 What we do -->
-  <section class="section" aria-labelledby="what-title">
-    <div class="container">
-      <div class="section__head" data-reveal>
-        <p class="eyebrow">What we do</p>
-        <h2 id="what-title">Debate, speakers, and a society of ideas</h2>
-        <p>Whig&#8209;Clio hosts Senate Debates, events with prominent speakers, social events, and more.</p>
-      </div>
-      <div class="grid grid--3">
-        <article class="card" data-reveal style="--i:0">
-          <div class="card__media"><img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/whigcliogoco.jpeg?w=1200&amp;ssl=1" srcset="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/whigcliogoco.jpeg?w=480&amp;ssl=1 480w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/whigcliogoco.jpeg?w=768&amp;ssl=1 768w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/whigcliogoco.jpeg?w=1200&amp;ssl=1 1200w" sizes="(min-width:900px) 380px, 90vw" width="1536" height="1157" alt="Whig-Clio Governing Council members in the Senate Chamber" class="obj-top30" loading="lazy" decoding="async"></div>
-          <div class="card__body">
-            <p class="eyebrow">Debate</p>
-            <h3 class="card__title"><a href="senate.html">Senate Debates</a></h3>
-            <p class="card__text">Where Princetonians come to debate the &ldquo;great public issues of our time.&rdquo;</p>
-            <span class="link-arrow">Inside the Senate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </div>
-        </article>
-        <article class="card" data-reveal style="--i:1">
-          <div class="card__media"><img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2020/03/Copy-of-AngelaDavis_0128.jpg?w=1200&amp;ssl=1" srcset="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2020/03/Copy-of-AngelaDavis_0128.jpg?w=480&amp;ssl=1 480w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2020/03/Copy-of-AngelaDavis_0128.jpg?w=768&amp;ssl=1 768w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2020/03/Copy-of-AngelaDavis_0128.jpg?w=1200&amp;ssl=1 1200w" sizes="(min-width:900px) 380px, 90vw" width="1536" height="1024" alt="A packed audience at a Whig-Clio speaker event" loading="lazy" decoding="async"></div>
-          <div class="card__body">
-            <p class="eyebrow">Speakers</p>
-            <h3 class="card__title"><a href="events.html">Speakers &amp; Events</a></h3>
-            <p class="card__text">Events with prominent speakers, hosted throughout the year in Whig Hall.</p>
-            <span class="link-arrow">See events <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </div>
-        </article>
-        <article class="card" data-reveal style="--i:2">
-          <div class="card__media"><img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/01/Herald-Photo-3-1.jpg?w=768&amp;ssl=1" srcset="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/01/Herald-Photo-3-1.jpg?w=480&amp;ssl=1 480w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/01/Herald-Photo-3-1.jpg?w=768&amp;ssl=1 768w" sizes="(min-width:900px) 380px, 90vw" width="768" height="578" alt="Members at a Whig-Clio event" loading="lazy" decoding="async"></div>
-          <div class="card__body">
-            <p class="eyebrow">Society</p>
-            <h3 class="card__title"><a href="about.html">Literary &amp; Social Life</a></h3>
-            <p class="card__text">Social events and a society devoted to writing, rhetoric and reasoned debate.</p>
-            <span class="link-arrow">About the Society <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </div>
-        </article>
+      <p class="cluster" style="margin-top:var(--s-4)">
+        <a href="events.html">All events</a>
+        <a class="ext" href="https://calendar.google.com/calendar/u/0?cid=Y19kYmY0MjhmYzVjNjRkZDQ5Y2FjZjM2MjkwZGEzMTc4NDgwMTA0MWNmNTdhNmNlYzhmMjNlZGZjMjZmZDgzZDE0QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Add the Student Google Calendar</a>
+        <a class="ext" href="https://calendar.google.com/calendar/u/0?cid=Y19jZmFjNjQzZjBmMWJjZGUwNTk3ZTJkMjc1NGE3MTRiOWEyMjk4NzkzZjI2YzE4MWQ4MDNiN2VmMDI2MTVmMWNhQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Add the Public Google Calendar</a>
+      </p>
+      <div class="embed-slot">
+        <button class="btn btn--quiet" type="button" data-embed-src="https://calendar.google.com/calendar/embed?src=c_cfac643f0f1bcde0597e2d2754a714b9a2298793f26c181d803b7ef02615f1ca%40group.calendar.google.com&amp;ctz=America%2FNew_York&amp;mode=AGENDA&amp;showTitle=0&amp;showPrint=0&amp;showTabs=0&amp;showCalendars=0&amp;bgcolor=%23FDFDFB" data-embed-title="Whig-Clio public calendar">Show the public calendar</button>
+        <noscript><p>The embedded calendar needs JavaScript. Use the calendar links above instead.</p></noscript>
       </div>
     </div>
   </section>
 
-  <!-- 4 Events -->
-  <section class="section section--alt" aria-labelledby="events-title">
+  <section class="section section--tight section--rule" aria-labelledby="join-title">
     <div class="container">
-      <div class="section__head" data-reveal>
-        <p class="eyebrow">On the calendar</p>
-        <h2 id="events-title">Recent events</h2>
-        <p>To find out about upcoming events, join our mailing list and add our Student or Public Google Calendar to stay up-to-date on our activities.</p>
+      <div class="prose">
+        <h2 id="join-title">How to join</h2>
+        <p>Princeton students become Members in Good Standing by attending and signing into at least three Whig&#8209;Clio events; active members of a subsidiary need to attend two. Members in Good Standing vote in Governing Council elections and can declare themselves Whig or Clio. <a href="join.html">Read the full membership details</a>.</p>
       </div>
-      <div class="events-layout">
-        <div class="event-list">
-          <article class="event" data-reveal style="--i:0">
-            <div class="event__date" aria-hidden="true"><span class="event__month">Apr</span><span class="event__day">30</span></div>
-            <div>
-              <p class="event__time">Apr 30, 2026 &middot; 5:00 pm</p>
-              <h3 class="event__title"><a href="events.html">Ilya Shapiro of the Manhattan Institute</a></h3>
-              <p class="event__meta">Free and open to the public. A moderated Q&amp;A on free speech on college campuses, presented by the Cliosophic Society.</p>
-            </div>
-          </article>
-          <article class="event" data-reveal style="--i:1">
-            <div class="event__date" aria-hidden="true"><span class="event__month">Apr</span><span class="event__day">27</span></div>
-            <div>
-              <p class="event__time">Apr 27, 2026 &middot; 5:00&ndash;6:00 pm</p>
-              <h3 class="event__title"><a href="events.html">Spring 2026 PLJ Symposium: Presenting Volume 5 Issues 1 &amp; 2</a></h3>
-              <p class="event__meta">Senate Chamber, 2nd Floor Whig Hall.</p>
-            </div>
-          </article>
-          <article class="event" data-reveal style="--i:2">
-            <div class="event__date" aria-hidden="true"><span class="event__month">Apr</span><span class="event__day">25</span></div>
-            <div>
-              <p class="event__time">Apr 25, 2026 &middot; 4:30&ndash;5:30 pm</p>
-              <h3 class="event__title"><a href="events.html">The Past, Present, and Future of India&ndash;Pakistan Relations</a></h3>
-              <p class="event__meta">A diplomacy workshop presented by the International Relations Council, in Whig Hall.</p>
-            </div>
-          </article>
-          <div data-reveal style="--i:3"><a class="link-arrow" href="events.html">All events <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="section section--loose section--rule" aria-labelledby="what-title">
+    <div class="container">
+      <h2 id="what-title">What we do</h2>
+      <div class="cols cols--reverse">
+        <figure class="figure" style="margin:0">
+          <img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/whigcliogoco.jpeg?w=1200&amp;ssl=1" srcset="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/whigcliogoco.jpeg?w=480&amp;ssl=1 480w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/whigcliogoco.jpeg?w=768&amp;ssl=1 768w, https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/whigcliogoco.jpeg?w=1200&amp;ssl=1 1200w" sizes="(min-width:900px) 45vw, 100vw" width="1536" height="1157" alt="Whig-Clio Governing Council members in the Senate Chamber" class="obj-top30" loading="lazy" decoding="async">
+          <figcaption>Governing Council members in the Senate Chamber, Whig Hall.</figcaption>
+        </figure>
+        <div class="prose">
+          <h3>Senate debates</h3>
+          <p>For more than 250 years the Senate has been where Princetonians come to debate the &ldquo;great public issues of our time.&rdquo; <a href="senate.html">About the Senate</a>.</p>
+          <h3>Speakers</h3>
+          <p>Whig&#8209;Clio hosts events with prominent speakers in Whig Hall. <a href="events.html">See the events</a>.</p>
+          <h3>Literary and social life</h3>
+          <p>The Society also holds social events and is devoted to writing, rhetoric and reasoned debate. <a href="about.html">About the Society</a>.</p>
         </div>
-        <aside class="panel" data-reveal style="--i:1" aria-labelledby="cal-title">
-          <p class="eyebrow">Stay in the loop</p>
-          <h3 id="cal-title">Add the calendar</h3>
-          <p>Subscribe to the mailing list and add either Google Calendar.</p>
-          <a class="btn btn--primary" href="https://forms.gle/dryNSvXdaiHqgxig6">Join the mailing list</a>
-          <a class="btn btn--light" href="https://calendar.google.com/calendar/u/0?cid=Y19kYmY0MjhmYzVjNjRkZDQ5Y2FjZjM2MjkwZGEzMTc4NDgwMTA0MWNmNTdhNmNlYzhmMjNlZGZjMjZmZDgzZDE0QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Student Google Calendar</a>
-          <a class="btn btn--light" href="https://calendar.google.com/calendar/u/0?cid=Y19jZmFjNjQzZjBmMWJjZGUwNTk3ZTJkMjc1NGE3MTRiOWEyMjk4NzkzZjI2YzE4MWQ4MDNiN2VmMDI2MTVmMWNhQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Public Google Calendar</a>
-        </aside>
       </div>
     </div>
   </section>
 
-  <!-- 5 Subsidiaries -->
-  <section class="section" aria-labelledby="subs-title">
+  <section class="section section--tight section--rule" aria-labelledby="subs-title">
     <div class="container">
-      <div class="section__head" data-reveal>
-        <p class="eyebrow">The subsidiaries</p>
-        <h2 id="subs-title">Many members call one of these groups home</h2>
-        <p>Specialized to different areas of debate and public speaking, our subsidiary organizations are open to all Princeton undergraduates to try out.</p>
+      <div class="section__head">
+        <h2 id="subs-title">Subsidiaries</h2>
+        <p>Each subsidiary specializes in an area of debate or public speaking. All Princeton undergraduates may try out.</p>
       </div>
-      <div class="sub-grid">
-        <a class="sub-card" href="subsidiaries.html#irc" data-reveal style="--i:0">
-          <span class="sub-card__abbr">IRC</span>
-          <h3 class="sub-card__title">International Relations Council <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3>
-          <p>The most dynamic forum for international issues on the Princeton campus, and home to Princeton&rsquo;s Model United Nations program.</p>
-        </a>
-        <a class="sub-card" href="subsidiaries.html#pdp" data-reveal style="--i:1">
-          <span class="sub-card__abbr">PDP</span>
-          <h3 class="sub-card__title">Princeton Debate Panel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3>
-          <p>One of the premiere collegiate debating societies in the country, competing in weekly tournaments sanctioned by APDA.</p>
-        </a>
-        <a class="sub-card" href="subsidiaries.html#mock-trial" data-reveal style="--i:2">
-          <span class="sub-card__abbr">Mock Trial</span>
-          <h3 class="sub-card__title">Princeton Mock Trial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3>
-          <p>A team-based competitive simulation of a courtroom trial, played against other schools.</p>
-        </a>
-        <a class="sub-card" href="subsidiaries.html#model-congress" data-reveal style="--i:3">
-          <span class="sub-card__abbr">PMC</span>
-          <h3 class="sub-card__title">Princeton Model Congress <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3>
-          <p>The oldest model congress in America. Its first conference took place in 1982.</p>
-        </a>
-        <a class="sub-card" href="subsidiaries.html#hdp" data-reveal style="--i:4">
-          <span class="sub-card__abbr">HDP</span>
-          <h3 class="sub-card__title">Honorary Debate Panel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3>
-          <p>Sponsors and promotes prize debates at Princeton University.</p>
-        </a>
-      </div>
+      <dl class="entries">
+        <dt><a href="subsidiaries.html#irc">International Relations Council</a></dt>
+        <dd>The most dynamic forum for international issues on the Princeton campus, and home to Princeton&rsquo;s Model United Nations program.</dd>
+        <dt><a href="subsidiaries.html#pdp">Princeton Debate Panel</a></dt>
+        <dd>One of the premiere collegiate debating societies in the country, competing in weekly tournaments sanctioned by APDA.</dd>
+        <dt><a href="subsidiaries.html#mock-trial">Princeton Mock Trial</a></dt>
+        <dd>A team-based competitive simulation of a courtroom trial, played against other schools.</dd>
+        <dt><a href="subsidiaries.html#model-congress">Princeton Model Congress</a></dt>
+        <dd>The oldest model congress in America. Its first conference took place in 1982.</dd>
+        <dt><a href="subsidiaries.html#hdp">Honorary Debate Panel</a></dt>
+        <dd>Sponsors and promotes prize debates at Princeton University.</dd>
+      </dl>
     </div>
   </section>
 
-  <!-- 6 From the archive -->
-  <section class="section section--alt" aria-labelledby="archive-title">
+  <section class="section section--loose" aria-labelledby="history-title">
     <div class="container">
-      <div class="split split--wide-text">
-        <div class="prose" data-reveal>
-          <p class="eyebrow">From the archive</p>
-          <h2 id="archive-title">The oldest college debating club in the United States</h2>
-          <p class="dropcap">The American Whig-Cliosophic Society is the oldest college debating club in the United States. Originally two separate groups, Whig and Clio (as they have been known commonly for most of their history) grew out of two earlier student societies, the Plain Dealing Club (Whig) and the Well Meaning Club (Clio), founded about 1765 to promote literary and debating activities.</p>
-          <div class="cluster">
-            <a class="btn btn--outline" href="history.html">Read the history <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="link-arrow" href="alumni.html">Notable alumni <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
+      <div class="cols">
+        <div class="prose">
+          <h2 id="history-title">History</h2>
+          <p>Whig and Clio grew out of two earlier student societies, the Plain Dealing Club (Whig) and the Well Meaning Club (Clio), founded about 1765 to promote literary and debating activities. Conflicts between the two groups led to their suppression in March 1769.</p>
+          <p>The American Whig Society was born on June 24, 1769, and the Cliosophic Society on June 7, 1770. <a href="history.html">Read the full history</a> or see the <a href="alumni.html">notable alumni</a>.</p>
         </div>
-        <figure class="pullquote" data-reveal style="--i:1">
+        <figure class="quote">
           <p>&ldquo;Their debates trained generations to consider the great public issues of the day, from slavery to American expansion, from women&rsquo;s rights to the dismemberment of the union.&rdquo;</p>
           <figcaption>From the Princeton Companion</figcaption>
         </figure>
@@ -236,28 +185,19 @@
     </div>
   </section>
 
-  <!-- 7 James Madison Award -->
-  <section class="band-dark" aria-labelledby="jma-title">
-    <div class="container band-dark__inner">
-      <div data-reveal>
-        <p class="eyebrow">The Society&rsquo;s highest honor</p>
-        <h2 id="jma-title">The James Madison Award for Distinguished Public Service</h2>
-        <p>Since 1960, the Society has bestowed its highest honor on an individual who has taken up the cause of dedicating their life to the betterment of society. Recent recipients include Joseph Manchin III (2025), Mark A. Milley (2023) and Terri Sewell (2020).</p>
-        <a class="btn btn--light" href="madison-award.html">See all recipients <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <section class="section section--tight section--rule" aria-labelledby="jma-title">
+    <div class="container">
+      <div class="cols">
+        <div class="prose">
+          <h2 id="jma-title">James Madison Award for Distinguished Public Service</h2>
+          <p>Since 1960 the Society has bestowed its highest honor on an individual who has taken up the cause of dedicating their life to the betterment of society. <a href="madison-award.html">See all recipients</a>.</p>
+        </div>
+        <ul class="register" aria-label="Most recent recipients">
+          <li><span class="register__year">2025</span><span class="register__name">Joseph Manchin III</span></li>
+          <li><span class="register__year">2023</span><span class="register__name">Mark A. Milley</span></li>
+          <li><span class="register__year">2020</span><span class="register__name">Terri Sewell</span></li>
+        </ul>
       </div>
-      <div class="band-dark__num" aria-hidden="true" data-reveal style="--i:1">1960</div>
-    </div>
-  </section>
-
-  <!-- 8 Join band -->
-  <section class="join-band" aria-labelledby="join-title">
-    <span class="join-band__party join-band__party--w" aria-hidden="true">Whig</span>
-    <span class="join-band__party join-band__party--c" aria-hidden="true">Clio</span>
-    <div class="container join-band__inner" data-reveal>
-      <p class="eyebrow">Membership</p>
-      <h2 id="join-title">Three events and you&rsquo;re a Member in Good Standing.</h2>
-      <p>Attend and sign into three Whig&#8209;Clio events, then declare yourself a Whig or a Clio. Members in Good Standing vote in Governing Council elections.</p>
-      <a class="btn btn--join" href="join.html">Join Whig&#8209;Clio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </section>
 
@@ -272,7 +212,7 @@
       </div>
       <div class="footer-cols">
         <div class="footer-col">
-          <h3>Society</h3>
+          <h2>Society</h2>
           <ul>
             <li><a href="about.html">About</a></li>
             <li><a href="history.html">History</a></li>
@@ -282,7 +222,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h3>Programs</h3>
+          <h2>Programs</h2>
           <ul>
             <li><a href="senate.html">The Senate</a></li>
             <li><a href="subsidiaries.html">Subsidiaries</a></li>
@@ -291,7 +231,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h3>Governance</h3>
+          <h2>Governance</h2>
           <ul>
             <li><a href="laws/index.html">Society Laws</a></li>
             <li><a href="laws/constitution.html">Constitution</a></li>
@@ -304,15 +244,15 @@
     </div>
     <div class="site-footer__contact">
       <div>
-        <h3>Contact</h3>
+        <h2>Contact</h2>
         <p><a href="mailto:whigcliosociety@gmail.com">whigcliosociety@gmail.com</a></p>
       </div>
       <div>
-        <h3>Mailing list</h3>
+        <h2>Mailing list</h2>
         <p><a href="https://forms.gle/dryNSvXdaiHqgxig6">Join the mailing list</a></p>
       </div>
       <div>
-        <h3>Calendars</h3>
+        <h2>Calendars</h2>
         <p><a href="https://calendar.google.com/calendar/u/0?cid=Y19kYmY0MjhmYzVjNjRkZDQ5Y2FjZjM2MjkwZGEzMTc4NDgwMTA0MWNmNTdhNmNlYzhmMjNlZGZjMjZmZDgzZDE0QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Student calendar</a> &middot; <a href="https://calendar.google.com/calendar/u/0?cid=Y19jZmFjNjQzZjBmMWJjZGUwNTk3ZTJkMjc1NGE3MTRiOWEyMjk4NzkzZjI2YzE4MWQ4MDNiN2VmMDI2MTVmMWNhQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Public calendar</a></p>
       </div>
     </div>

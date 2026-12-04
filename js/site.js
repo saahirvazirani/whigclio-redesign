@@ -1,8 +1,8 @@
 /* Whig-Clio redesign: vanilla JS, deferred. */
 (function () {
   'use strict';
-  var root = document.documentElement;
-  root.classList.add('js');
+  /* 'js' class only switches the nav between inline (no JS) and menu; content never depends on it */
+  document.documentElement.classList.add('js');
 
   var desktop = window.matchMedia('(min-width: 1000px)');
   var toggle = document.querySelector('.nav-toggle');
@@ -80,21 +80,6 @@
       setMenu(false); toggle.focus();
     }
   });
-
-  /* ---- scroll reveal ---- */
-  var items = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!items.length) return;
-  if (reduce || !('IntersectionObserver' in window)) {
-    items.forEach(function (el) { el.classList.add('is-visible'); });
-  } else {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-    items.forEach(function (el) { io.observe(el); });
-  }
 })();
 
 /* ---- footer year ---- */
@@ -112,4 +97,24 @@
   sync();
   if (mq.addEventListener) mq.addEventListener('change', sync);
   d.addEventListener('click', function (e) { if (e.target.closest('a') && !mq.matches) d.open = false; });
+})();
+
+/* Click-to-load embeds: <button data-embed-src="..." data-embed-title="...">; nothing loads until asked */
+(function () {
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-embed-src]');
+    if (!btn) return;
+    var src = btn.getAttribute('data-embed-src') || '';
+    /* Only allow the Google Calendar embed origin */
+    if (src.indexOf('https://calendar.google.com/calendar/embed?') !== 0) return;
+    var f = document.createElement('iframe');
+    f.src = src;
+    f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');
+    f.title = btn.getAttribute('data-embed-title') || 'Embedded content';
+    f.loading = 'lazy';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.className = 'calendar-embed';
+    btn.replaceWith(f);
+    f.focus();
+  });
 })();

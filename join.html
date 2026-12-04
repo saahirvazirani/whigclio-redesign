@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://i0.wp.com https://whigclio.princeton.edu; frame-src https://calendar.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Join | Whig-Clio</title>
@@ -10,24 +12,15 @@
 <meta property="og:title" content="Join | Whig-Clio">
 <meta property="og:description" content="How to become a Member in Good Standing of the American Whig-Cliosophic Society at Princeton: three steps, membership benefits, calendars and contact.">
 <meta property="og:image" content="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=1200&amp;ssl=1">
-<meta name="theme-color" content="#13233B">
+<meta name="theme-color" content="#FDFDFB">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://i0.wp.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&amp;family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&amp;family=Public+Sans:wght@400;500;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
-<style>
-  .join-steps { display: grid; gap: var(--s-5); padding-left: var(--s-6); margin: var(--s-5) 0 0; }
-  .join-steps li::marker { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; color: var(--gold); font-variant-numeric: oldstyle-nums; }
-  .join-steps h3 { margin: 0 0 var(--s-2); }
-  .benefits { display: grid; gap: var(--s-4); grid-template-columns: 1fr; }
-  @media (min-width: 900px) { .benefits { grid-template-columns: repeat(3, 1fr); } }
-  .benefit { background: var(--card); border: 1px solid var(--border); border-top: 3px solid var(--gold); padding: var(--s-5); border-radius: var(--radius); }
-  .benefit h3 { margin: 0 0 var(--s-2); }
-  .benefit p { margin: 0; }
-</style>
 <script src="js/site.js" defer></script>
+
 </head>
 <body>
 <div class="concept-banner" role="note">Unofficial redesign concept, not the official Whig-Clio website. Visit the official site at <a href="https://whigclio.princeton.edu/">whigclio.princeton.edu</a>.</div>
@@ -35,7 +28,6 @@
   <a class="skip-link" href="#main">Skip to main content</a>
   <div class="container site-header__inner">
     <a class="wordmark" href="index.html" aria-label="Whig-Clio, The American Whig-Cliosophic Society, home">
-      <svg class="wordmark__glyph" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12 16 4l13 8z"/><path d="M7 15v10M13 15v10M19 15v10M25 15v10"/><path d="M4 27h24M2 30h28"/></svg>
       <span class="wordmark__text">
         <span class="wordmark__name">Whig&#8209;Clio</span>
         <span class="wordmark__sub">The American Whig&#8209;Cliosophic Society</span>
@@ -65,7 +57,7 @@
         <li><a class="nav-link" href="madison-award.html">Madison Award</a></li>
         <li><a class="nav-link" href="events.html">Events</a></li>
         <li><a class="nav-link" href="laws/index.html">Society Laws</a></li>
-        <li class="nav-cta"><a class="btn btn--primary btn--sm" href="join.html" aria-current="page">Join Whig&#8209;Clio</a></li>
+        <li class="nav-cta"><a class="btn btn--quiet btn--sm" href="join.html" aria-current="page">Join Whig&#8209;Clio</a></li>
       </ul>
     </nav>
   </div>
@@ -73,104 +65,60 @@
 
 <main id="main">
 <header class="page-header"><div class="container">
-  <p class="breadcrumb"><a href="index.html">Home</a> / Join</p>
-  <p class="eyebrow">Membership</p>
-  <h1>Join Whig&#8209;Clio</h1>
-  <p class="page-header__lede">Whig&#8209;Clio is Princeton&rsquo;s political, literary, and debating society. Here is how to become a Member in Good Standing.</p>
+  <h1>Join Whig-Clio</h1>
+  <p class="page-header__lede">Princeton students become Members in Good Standing of the American Whig-Cliosophic Society in three steps.</p>
 </div></header>
 
-<section class="section" aria-labelledby="how-title">
+<section class="section section--tight">
   <div class="container">
-    <div class="split split--wide-text">
-      <div class="prose" data-reveal>
-        <p class="eyebrow">How to join</p>
-        <h2 id="how-title">Three steps to Good Standing</h2>
-        <p>Whig&#8209;Clio is the oldest collegiate literary and debating society in the United States, founded by students like James Madison and Aaron Burr. To be considered a Member in Good Standing of the American Whig&#8209;Cliosophic Society, Princeton students follow these steps.</p>
-        <ol class="join-steps">
-          <li>
-            <h3>Join the mailing list</h3>
-            <p>Sign up on the mailing list and add the Student or Public Google Calendar to stay up to date on our activities.</p>
-          </li>
-          <li>
-            <h3>Attend and sign in to three events</h3>
-            <p>Attend and sign into at least three Whig&#8209;Clio events. Active members of subsidiaries, including the International Relations Council, Princeton Debate Panel, Princeton Model Congress, and Princeton Mock Trial, need only two events.</p>
-          </li>
-          <li>
-            <h3>Declare Whig or Clio, if you like</h3>
-            <p>Members in Good Standing may declare themselves Whig (the left-leaning party) or Clio (the right-leaning party), depending on their political identity. To be a Member in Good Standing of either party, attend and sign into at least two party-specific events. Alternatively, meet with your party chair or represent your party at a Senate Debate.</p>
-          </li>
-        </ol>
-      </div>
-      <div class="split__media" data-reveal style="--i:1">
-        <img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/01/Herald-Photo-3-1.jpg?w=768&amp;ssl=1" width="768" height="578" alt="Members at a Whig-Clio event" loading="lazy" decoding="async">
-      </div>
+    <div class="prose">
+      <h2>Steps to become a Member in Good Standing</h2>
+      <ol>
+        <li>Join the mailing list.</li>
+        <li>Attend and sign in to at least three Whig-Clio events. Active members of a subsidiary need to attend and sign in to two events.</li>
+        <li>Optionally, declare yourself a member of Whig or Clio. Members in Good Standing can declare themselves as members of Whig (the left-leaning party) or Clio (the right-leaning party), depending on their political identity. To become a member of either party, attend and sign in to at least two party-specific events. Alternatively, meet with your party chair or represent your party at a Senate debate.</li>
+      </ol>
+      <p class="cluster"><a class="btn" href="https://forms.gle/dryNSvXdaiHqgxig6">Join the mailing list</a> <a href="events.html">See upcoming events</a></p>
     </div>
   </div>
 </section>
 
-<section class="section section--alt" aria-labelledby="benefits-title">
+<section class="section section--rule" aria-labelledby="benefits-title">
   <div class="container">
-    <div class="section__head" data-reveal>
-      <p class="eyebrow">Membership benefits</p>
-      <h2 id="benefits-title">What membership includes</h2>
-    </div>
-    <div class="benefits">
-      <article class="benefit" data-reveal style="--i:0">
-        <h3>Governing Council elections</h3>
-        <p>Members in Good Standing can vote in general elections for the Whig&#8209;Clio Governing Council.</p>
-      </article>
-      <article class="benefit" data-reveal style="--i:1">
-        <h3>Party elections</h3>
-        <p>Whig and Clio members can vote in their respective party elections.</p>
-      </article>
-      <article class="benefit" data-reveal style="--i:2">
-        <h3>Lounge access</h3>
-        <p>Members have card access to the Whig&#8209;Clio Lounge, the Stokes Lounge in the basement of Whig Hall.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="calendars-title">
-  <div class="container">
-    <div class="split split--wide-text">
-      <div class="prose" data-reveal>
-        <p class="eyebrow">Stay informed</p>
-        <h2 id="calendars-title">Calendars and contact</h2>
-        <p>Add either calendar to follow our events. The Student Google Calendar and the Public Google Calendar both list Whig&#8209;Clio events.</p>
-        <div class="cluster">
-          <a class="btn btn--outline" href="https://calendar.google.com/calendar/u/0?cid=Y19kYmY0MjhmYzVjNjRkZDQ5Y2FjZjM2MjkwZGEzMTc4NDgwMTA0MWNmNTdhNmNlYzhmMjNlZGZjMjZmZDgzZDE0QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Student Google Calendar</a>
-          <a class="btn btn--outline" href="https://calendar.google.com/calendar/u/0?cid=Y19jZmFjNjQzZjBmMWJjZGUwNTk3ZTJkMjc1NGE3MTRiOWEyMjk4NzkzZjI2YzE4MWQ4MDNiN2VmMDI2MTVmMWNhQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Public Google Calendar</a>
-        </div>
-        <h3>Contact</h3>
-        <p>Email <a href="mailto:whigcliosociety@gmail.com">whigcliosociety@gmail.com</a> with any questions, comments, or concerns.</p>
+    <div class="cols">
+      <div class="prose">
+        <h2 id="benefits-title">Membership benefits</h2>
+        <ul>
+          <li>Members in Good Standing can vote in general elections for the Whig-Clio Governing Council.</li>
+          <li>Whig and Clio members can vote in their respective party elections.</li>
+          <li>Members have access to the Whig-Clio Lounge, Stokes Lounge in the basement of Whig Hall. To use this perk, contact <a href="mailto:whigcliosociety@gmail.com">whigcliosociety@gmail.com</a>.</li>
+        </ul>
+        <h3>Subsidiary members</h3>
+        <p>All Princeton undergraduate students may try out for the subsidiaries or staff subsidiary conferences. See the <a href="subsidiaries.html">subsidiaries</a> page for tryout information.</p>
       </div>
-      <div class="split__media" data-reveal style="--i:1">
-        <img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2020/03/Copy-of-AngelaDavis_0128.jpg?w=1536&amp;ssl=1" width="1536" height="1024" alt="A packed audience at a Whig-Clio speaker event" loading="lazy" decoding="async">
-      </div>
+      <figure class="figure"><img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/01/Herald-Photo-3-1.jpg?w=768&amp;ssl=1" width="768" height="578" alt="Members at a Whig-Clio event" sizes="(min-width:900px) 45vw, 100vw" loading="lazy" decoding="async"></figure>
     </div>
   </div>
 </section>
 
-<section class="section section--alt" aria-labelledby="open-title">
-  <div class="container prose" data-reveal>
-    <p class="eyebrow">Open to all</p>
-    <h2 id="open-title">Open to all Princeton students</h2>
-    <p>This organization is open to all Princeton University students interested in supporting our organization&rsquo;s mission, regardless of identity, such as race, sex, ethnicity, national origin, or other protected characteristics.</p>
-  </div>
-</section>
-
-<section class="section section--dark" aria-labelledby="cta-title">
+<section class="section section--tight section--rule" aria-labelledby="contact-title">
   <div class="container">
-    <div class="section__head" data-reveal>
-      <p class="eyebrow">Next step</p>
-      <h2 id="cta-title">See what is coming up</h2>
-      <p>Find upcoming talks, symposia and workshops on our events page.</p>
+    <div class="prose">
+      <h2 id="contact-title">Calendars and contact</h2>
+      <p class="cluster"><a class="ext" href="https://calendar.google.com/calendar/u/0?cid=Y19kYmY0MjhmYzVjNjRkZDQ5Y2FjZjM2MjkwZGEzMTc4NDgwMTA0MWNmNTdhNmNlYzhmMjNlZGZjMjZmZDgzZDE0QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Add the Student Google Calendar</a> <a class="ext" href="https://calendar.google.com/calendar/u/0?cid=Y19jZmFjNjQzZjBmMWJjZGUwNTk3ZTJkMjc1NGE3MTRiOWEyMjk4NzkzZjI2YzE4MWQ4MDNiN2VmMDI2MTVmMWNhQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Add the Public Google Calendar</a></p>
+      <p>Email <a href="mailto:whigcliosociety@gmail.com">whigcliosociety@gmail.com</a> with any questions, comments or concerns.</p>
     </div>
-    <div class="cluster" data-reveal><a class="btn btn--light" href="events.html">See upcoming events <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
+<section class="section section--tight section--rule" aria-labelledby="open-title">
+  <div class="container">
+    <div class="prose">
+      <h2 id="open-title">Who may join</h2>
+      <p>This organization is open to all Princeton University students interested in supporting our organization&rsquo;s mission, regardless of identity, such as race, sex, ethnicity, national origin, or other protected characteristics.</p>
+    </div>
+  </div>
+</section>
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -182,7 +130,7 @@
       </div>
       <div class="footer-cols">
         <div class="footer-col">
-          <h3>Society</h3>
+          <h2>Society</h2>
           <ul>
             <li><a href="about.html">About</a></li>
             <li><a href="history.html">History</a></li>
@@ -192,7 +140,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h3>Programs</h3>
+          <h2>Programs</h2>
           <ul>
             <li><a href="senate.html">The Senate</a></li>
             <li><a href="subsidiaries.html">Subsidiaries</a></li>
@@ -201,7 +149,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h3>Governance</h3>
+          <h2>Governance</h2>
           <ul>
             <li><a href="laws/index.html">Society Laws</a></li>
             <li><a href="laws/constitution.html">Constitution</a></li>
@@ -214,15 +162,15 @@
     </div>
     <div class="site-footer__contact">
       <div>
-        <h3>Contact</h3>
+        <h2>Contact</h2>
         <p><a href="mailto:whigcliosociety@gmail.com">whigcliosociety@gmail.com</a></p>
       </div>
       <div>
-        <h3>Mailing list</h3>
+        <h2>Mailing list</h2>
         <p><a href="https://forms.gle/dryNSvXdaiHqgxig6">Join the mailing list</a></p>
       </div>
       <div>
-        <h3>Calendars</h3>
+        <h2>Calendars</h2>
         <p><a href="https://calendar.google.com/calendar/u/0?cid=Y19kYmY0MjhmYzVjNjRkZDQ5Y2FjZjM2MjkwZGEzMTc4NDgwMTA0MWNmNTdhNmNlYzhmMjNlZGZjMjZmZDgzZDE0QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Student calendar</a> &middot; <a href="https://calendar.google.com/calendar/u/0?cid=Y19jZmFjNjQzZjBmMWJjZGUwNTk3ZTJkMjc1NGE3MTRiOWEyMjk4NzkzZjI2YzE4MWQ4MDNiN2VmMDI2MTVmMWNhQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Public calendar</a></p>
       </div>
     </div>

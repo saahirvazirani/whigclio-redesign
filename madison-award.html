@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://i0.wp.com https://whigclio.princeton.edu; frame-src https://calendar.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Madison Award | Whig-Clio</title>
@@ -10,22 +12,15 @@
 <meta property="og:title" content="Madison Award | Whig-Clio">
 <meta property="og:description" content="The James Madison Award for Distinguished Public Service, the Society&rsquo;s highest honor, given since 1960, with the full list of laureates.">
 <meta property="og:image" content="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=1200&amp;ssl=1">
-<meta name="theme-color" content="#13233B">
+<meta name="theme-color" content="#FDFDFB">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://i0.wp.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&amp;family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&amp;family=Public+Sans:wght@400;500;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
-<style>
-  .laureates { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; column-gap: var(--s-7); }
-  @media (min-width: 640px) { .laureates { grid-template-columns: repeat(2, 1fr); } }
-  @media (min-width: 900px) { .laureates { grid-template-columns: repeat(3, 1fr); } }
-  .laureate { display: flex; align-items: baseline; gap: var(--s-3); padding: var(--s-3) 0; border-bottom: 1px solid var(--border); }
-  .laureate__year { font-family: var(--font-display); font-size: 1.375rem; font-weight: 600; color: var(--gold); font-variant-numeric: oldstyle-nums; min-width: 3.2em; }
-  .laureate__name { font-size: 1.0625rem; }
-</style>
 <script src="js/site.js" defer></script>
+
 </head>
 <body>
 <div class="concept-banner" role="note">Unofficial redesign concept, not the official Whig-Clio website. Visit the official site at <a href="https://whigclio.princeton.edu/">whigclio.princeton.edu</a>.</div>
@@ -33,7 +28,6 @@
   <a class="skip-link" href="#main">Skip to main content</a>
   <div class="container site-header__inner">
     <a class="wordmark" href="index.html" aria-label="Whig-Clio, The American Whig-Cliosophic Society, home">
-      <svg class="wordmark__glyph" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12 16 4l13 8z"/><path d="M7 15v10M13 15v10M19 15v10M25 15v10"/><path d="M4 27h24M2 30h28"/></svg>
       <span class="wordmark__text">
         <span class="wordmark__name">Whig&#8209;Clio</span>
         <span class="wordmark__sub">The American Whig&#8209;Cliosophic Society</span>
@@ -63,7 +57,7 @@
         <li><a class="nav-link" href="madison-award.html" aria-current="page">Madison Award</a></li>
         <li><a class="nav-link" href="events.html">Events</a></li>
         <li><a class="nav-link" href="laws/index.html">Society Laws</a></li>
-        <li class="nav-cta"><a class="btn btn--primary btn--sm" href="join.html">Join Whig&#8209;Clio</a></li>
+        <li class="nav-cta"><a class="btn btn--quiet btn--sm" href="join.html">Join Whig&#8209;Clio</a></li>
       </ul>
     </nav>
   </div>
@@ -71,101 +65,79 @@
 
 <main id="main">
 <header class="page-header"><div class="container">
-  <p class="breadcrumb"><a href="index.html">Home</a> / Madison Award</p>
-  <p class="eyebrow">The Society&rsquo;s highest honor</p>
   <h1>James Madison Award for Distinguished Public Service</h1>
-  <p class="page-header__lede">Given since 1960 to an individual who has taken up the arduous but righteous cause of dedicating their life to the betterment of society.</p>
+  <p class="page-header__lede">The Society&rsquo;s highest honor, presented since 1960.</p>
 </div></header>
 
-<section class="section" aria-labelledby="story-title">
+<section class="section section--tight">
   <div class="container">
-    <div class="split split--wide-text">
-      <div class="prose" data-reveal>
-        <p class="eyebrow">The award</p>
-        <h2 id="story-title">Recognizing public service since 1960</h2>
-        <p class="dropcap">Since 1960, the American Whig-Cliosophic Society at Princeton University has bestowed its highest honor, the James Madison Award for Distinguished Public Service (JMA), to an individual who has taken up the arduous but righteous cause of dedicating their life to the betterment of society.</p>
-        <p>From diplomats to activists, and from Presidents of the United States to foreign royalty, this award has honored the men and women courageous enough to confront some of society&rsquo;s biggest challenges. With a passion for progress and a penchant for problem-solving, JMA recipients have improved the communities in which they live.</p>
+    <div class="cols">
+      <div class="prose">
+        <p>Since 1960, the American Whig-Cliosophic Society at Princeton University has bestowed its highest honor, the James Madison Award for Distinguished Public Service (JMA), on an individual who has dedicated their life to the betterment of society. From diplomats to activists, and from Presidents of the United States to foreign royalty, the award has honored men and women who confronted some of society&rsquo;s biggest challenges.</p>
+        <p>With a passion for progress and a penchant for problem-solving, JMA recipients have improved the communities in which they live.</p>
       </div>
-      <div class="split__media" data-reveal style="--i:1">
-        <img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=1200&amp;ssl=1" width="1200" height="744" alt="Ionic columns of Whig Hall at dusk" decoding="async">
-      </div>
+      <figure class="figure"><img src="https://i0.wp.com/whigclio.princeton.edu/wp-content/uploads/sites/378/2024/02/PXL_20230224_221932831-scaled-e1784752231757.jpg?w=1200&amp;ssl=1" width="1200" height="744" alt="Ionic columns of Whig Hall at dusk" sizes="(min-width:900px) 45vw, 100vw" loading="lazy" decoding="async"></figure>
     </div>
   </div>
 </section>
 
-<section class="section section--alt" aria-labelledby="laureates-title">
+<section class="section section--rule" aria-labelledby="recipients-title">
   <div class="container">
-    <div class="section__head" data-reveal>
-      <p class="eyebrow">Past recipients</p>
-      <h2 id="laureates-title">Laureates of the James Madison Award</h2>
-      <p>Recipients, newest first.</p>
-    </div>
-    <ul class="laureates" data-reveal>
-    <li class="laureate"><span class="laureate__year">2025</span><span class="laureate__name">Joseph Manchin III</span></li>
-    <li class="laureate"><span class="laureate__year">2023</span><span class="laureate__name">Mark A. Milley</span></li>
-    <li class="laureate"><span class="laureate__year">2020</span><span class="laureate__name">Terri Sewell</span></li>
-    <li class="laureate"><span class="laureate__year">2016</span><span class="laureate__name">Ted Cruz</span></li>
-    <li class="laureate"><span class="laureate__year">2015</span><span class="laureate__name">Jimmy Carter</span></li>
-    <li class="laureate"><span class="laureate__year">2014</span><span class="laureate__name">Ben Bernanke</span></li>
-    <li class="laureate"><span class="laureate__year">2013</span><span class="laureate__name">Chen Guangcheng</span></li>
-    <li class="laureate"><span class="laureate__year">2010</span><span class="laureate__name">Prince Hans-Adam II</span></li>
-    <li class="laureate"><span class="laureate__year">2009</span><span class="laureate__name">Jeffrey Sachs</span></li>
-    <li class="laureate"><span class="laureate__year">2008</span><span class="laureate__name">Antonin Scalia</span></li>
-    <li class="laureate"><span class="laureate__year">2006</span><span class="laureate__name">Stephen Breyer</span></li>
-    <li class="laureate"><span class="laureate__year">2004</span><span class="laureate__name">George Shultz</span></li>
-    <li class="laureate"><span class="laureate__year">2003</span><span class="laureate__name">Sandra Day O’Connor</span></li>
-    <li class="laureate"><span class="laureate__year">2003</span><span class="laureate__name">William Frist</span></li>
-    <li class="laureate"><span class="laureate__year">2002</span><span class="laureate__name">Kofi Annan</span></li>
-    <li class="laureate"><span class="laureate__year">2000</span><span class="laureate__name">Bill Clinton</span></li>
-    <li class="laureate"><span class="laureate__year">1997</span><span class="laureate__name">Patricia Schroeder</span></li>
-    <li class="laureate"><span class="laureate__year">1995</span><span class="laureate__name">Robert MacNeil</span></li>
-    <li class="laureate"><span class="laureate__year">1994</span><span class="laureate__name">Sarah Brady</span></li>
-    <li class="laureate"><span class="laureate__year">1991</span><span class="laureate__name">Jesse Jackson</span></li>
-    <li class="laureate"><span class="laureate__year">1990</span><span class="laureate__name">Ralph Nader</span></li>
-    <li class="laureate"><span class="laureate__year">1989</span><span class="laureate__name">C. Leslie Rice, Jr.</span></li>
-    <li class="laureate"><span class="laureate__year">1988</span><span class="laureate__name">Barry Goldwater</span></li>
-    <li class="laureate"><span class="laureate__year">1987</span><span class="laureate__name">Warren Burger</span></li>
-    <li class="laureate"><span class="laureate__year">1986</span><span class="laureate__name">Paul Volcker</span></li>
-    <li class="laureate"><span class="laureate__year">1985</span><span class="laureate__name">George Kennan</span></li>
-    <li class="laureate"><span class="laureate__year">1984</span><span class="laureate__name">Bob Hope</span></li>
-    <li class="laureate"><span class="laureate__year">1982</span><span class="laureate__name">Jacob K. Javits</span></li>
-    <li class="laureate"><span class="laureate__year">1981</span><span class="laureate__name">Potter Stewart</span></li>
-    <li class="laureate"><span class="laureate__year">1980</span><span class="laureate__name">Millard C. Farmer</span></li>
-    <li class="laureate"><span class="laureate__year">1979</span><span class="laureate__name">Roger Baldwin</span></li>
-    <li class="laureate"><span class="laureate__year">1978</span><span class="laureate__name">Leon Jaworski</span></li>
-    <li class="laureate"><span class="laureate__year">1976</span><span class="laureate__name">Mike Mansfield</span></li>
-    <li class="laureate"><span class="laureate__year">1975</span><span class="laureate__name">William O. Douglas</span></li>
-    <li class="laureate"><span class="laureate__year">1974</span><span class="laureate__name">Golda Meir</span></li>
-    <li class="laureate"><span class="laureate__year">1973</span><span class="laureate__name">J. W. Fulbright</span></li>
-    <li class="laureate"><span class="laureate__year">1972</span><span class="laureate__name">Walter Cronkite</span></li>
-    <li class="laureate"><span class="laureate__year">1971</span><span class="laureate__name">Robert F. Goheen</span></li>
-    <li class="laureate"><span class="laureate__year">1970</span><span class="laureate__name">Averell Harriman</span></li>
-    <li class="laureate"><span class="laureate__year">1969</span><span class="laureate__name">Earl Warren</span></li>
-    <li class="laureate"><span class="laureate__year">1968</span><span class="laureate__name">Roy Wilkins</span></li>
-    <li class="laureate"><span class="laureate__year">1967</span><span class="laureate__name">John Harlan</span></li>
-    <li class="laureate"><span class="laureate__year">1966</span><span class="laureate__name">Allen W. Dulles</span></li>
-    <li class="laureate"><span class="laureate__year">1966</span><span class="laureate__name">Claiborne Pell</span></li>
-    <li class="laureate"><span class="laureate__year">1965</span><span class="laureate__name">Harlan Cleveland</span></li>
-    <li class="laureate"><span class="laureate__year">1964</span><span class="laureate__name">Adlai Stevenson</span></li>
-    <li class="laureate"><span class="laureate__year">1963</span><span class="laureate__name">Maxwell Taylor</span></li>
-    <li class="laureate"><span class="laureate__year">1962</span><span class="laureate__name">Stuart Symington</span></li>
-    <li class="laureate"><span class="laureate__year">1961</span><span class="laureate__name">Robert Meyner</span></li>
-    <li class="laureate"><span class="laureate__year">1960</span><span class="laureate__name">Dean Acheson</span></li>
+    <div class="section__head"><h2 id="recipients-title">Recipients</h2><p>All laureates, newest first.</p></div>
+    <ul class="register register--columns">
+    <li><span class="register__year">2025</span><span class="register__name">Joseph Manchin III</span></li>
+    <li><span class="register__year">2023</span><span class="register__name">Mark A. Milley</span></li>
+    <li><span class="register__year">2020</span><span class="register__name">Terri Sewell</span></li>
+    <li><span class="register__year">2016</span><span class="register__name">Ted Cruz</span></li>
+    <li><span class="register__year">2015</span><span class="register__name">Jimmy Carter</span></li>
+    <li><span class="register__year">2014</span><span class="register__name">Ben Bernanke</span></li>
+    <li><span class="register__year">2013</span><span class="register__name">Chen Guangcheng</span></li>
+    <li><span class="register__year">2010</span><span class="register__name">Prince Hans-Adam II</span></li>
+    <li><span class="register__year">2009</span><span class="register__name">Jeffrey Sachs</span></li>
+    <li><span class="register__year">2008</span><span class="register__name">Antonin Scalia</span></li>
+    <li><span class="register__year">2006</span><span class="register__name">Stephen Breyer</span></li>
+    <li><span class="register__year">2004</span><span class="register__name">George Shultz</span></li>
+    <li><span class="register__year">2003</span><span class="register__name">Sandra Day O’Connor</span></li>
+    <li><span class="register__year">2003</span><span class="register__name">William Frist</span></li>
+    <li><span class="register__year">2002</span><span class="register__name">Kofi Annan</span></li>
+    <li><span class="register__year">2000</span><span class="register__name">Bill Clinton</span></li>
+    <li><span class="register__year">1997</span><span class="register__name">Patricia Schroeder</span></li>
+    <li><span class="register__year">1995</span><span class="register__name">Robert MacNeil</span></li>
+    <li><span class="register__year">1994</span><span class="register__name">Sarah Brady</span></li>
+    <li><span class="register__year">1991</span><span class="register__name">Jesse Jackson</span></li>
+    <li><span class="register__year">1990</span><span class="register__name">Ralph Nader</span></li>
+    <li><span class="register__year">1989</span><span class="register__name">C. Leslie Rice, Jr.</span></li>
+    <li><span class="register__year">1988</span><span class="register__name">Barry Goldwater</span></li>
+    <li><span class="register__year">1987</span><span class="register__name">Warren Burger</span></li>
+    <li><span class="register__year">1986</span><span class="register__name">Paul Volcker</span></li>
+    <li><span class="register__year">1985</span><span class="register__name">George Kennan</span></li>
+    <li><span class="register__year">1984</span><span class="register__name">Bob Hope</span></li>
+    <li><span class="register__year">1982</span><span class="register__name">Jacob K. Javits</span></li>
+    <li><span class="register__year">1981</span><span class="register__name">Potter Stewart</span></li>
+    <li><span class="register__year">1980</span><span class="register__name">Millard C. Farmer</span></li>
+    <li><span class="register__year">1979</span><span class="register__name">Roger Baldwin</span></li>
+    <li><span class="register__year">1978</span><span class="register__name">Leon Jaworski</span></li>
+    <li><span class="register__year">1976</span><span class="register__name">Mike Mansfield</span></li>
+    <li><span class="register__year">1975</span><span class="register__name">William O. Douglas</span></li>
+    <li><span class="register__year">1974</span><span class="register__name">Golda Meir</span></li>
+    <li><span class="register__year">1973</span><span class="register__name">J. W. Fulbright</span></li>
+    <li><span class="register__year">1972</span><span class="register__name">Walter Cronkite</span></li>
+    <li><span class="register__year">1971</span><span class="register__name">Robert F. Goheen</span></li>
+    <li><span class="register__year">1970</span><span class="register__name">Averell Harriman</span></li>
+    <li><span class="register__year">1969</span><span class="register__name">Earl Warren</span></li>
+    <li><span class="register__year">1968</span><span class="register__name">Roy Wilkins</span></li>
+    <li><span class="register__year">1967</span><span class="register__name">John Harlan</span></li>
+    <li><span class="register__year">1966</span><span class="register__name">Allen W. Dulles</span></li>
+    <li><span class="register__year">1966</span><span class="register__name">Claiborne Pell</span></li>
+    <li><span class="register__year">1965</span><span class="register__name">Harlan Cleveland</span></li>
+    <li><span class="register__year">1964</span><span class="register__name">Adlai Stevenson</span></li>
+    <li><span class="register__year">1963</span><span class="register__name">Maxwell Taylor</span></li>
+    <li><span class="register__year">1962</span><span class="register__name">Stuart Symington</span></li>
+    <li><span class="register__year">1961</span><span class="register__name">Robert Meyner</span></li>
+    <li><span class="register__year">1960</span><span class="register__name">Dean Acheson</span></li>
     </ul>
   </div>
 </section>
-
-<section class="section section--dark" aria-labelledby="cta-title">
-  <div class="container">
-    <div class="section__head" data-reveal>
-      <p class="eyebrow">Membership</p>
-      <h2 id="cta-title">Join Whig&#8209;Clio</h2>
-      <p>Three events and you&rsquo;re a Member in Good Standing of the American Whig&#8209;Cliosophic Society.</p>
-    </div>
-    <div class="cluster" data-reveal><a class="btn btn--primary" href="join.html">How to join <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--light" href="events.html">See upcoming events</a></div>
-  </div>
-</section>
-
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -177,7 +149,7 @@
       </div>
       <div class="footer-cols">
         <div class="footer-col">
-          <h3>Society</h3>
+          <h2>Society</h2>
           <ul>
             <li><a href="about.html">About</a></li>
             <li><a href="history.html">History</a></li>
@@ -187,7 +159,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h3>Programs</h3>
+          <h2>Programs</h2>
           <ul>
             <li><a href="senate.html">The Senate</a></li>
             <li><a href="subsidiaries.html">Subsidiaries</a></li>
@@ -196,7 +168,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h3>Governance</h3>
+          <h2>Governance</h2>
           <ul>
             <li><a href="laws/index.html">Society Laws</a></li>
             <li><a href="laws/constitution.html">Constitution</a></li>
@@ -209,15 +181,15 @@
     </div>
     <div class="site-footer__contact">
       <div>
-        <h3>Contact</h3>
+        <h2>Contact</h2>
         <p><a href="mailto:whigcliosociety@gmail.com">whigcliosociety@gmail.com</a></p>
       </div>
       <div>
-        <h3>Mailing list</h3>
+        <h2>Mailing list</h2>
         <p><a href="https://forms.gle/dryNSvXdaiHqgxig6">Join the mailing list</a></p>
       </div>
       <div>
-        <h3>Calendars</h3>
+        <h2>Calendars</h2>
         <p><a href="https://calendar.google.com/calendar/u/0?cid=Y19kYmY0MjhmYzVjNjRkZDQ5Y2FjZjM2MjkwZGEzMTc4NDgwMTA0MWNmNTdhNmNlYzhmMjNlZGZjMjZmZDgzZDE0QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Student calendar</a> &middot; <a href="https://calendar.google.com/calendar/u/0?cid=Y19jZmFjNjQzZjBmMWJjZGUwNTk3ZTJkMjc1NGE3MTRiOWEyMjk4NzkzZjI2YzE4MWQ4MDNiN2VmMDI2MTVmMWNhQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">Public calendar</a></p>
       </div>
     </div>
